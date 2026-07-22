@@ -24,7 +24,7 @@ export function SiteFooter() {
         </div>
         <div className="border-foreground/10 flex flex-col items-center justify-between border-t pt-4 md:flex-row">
           <p className="text-foreground/60 mb-4 text-sm md:mb-0">
-            © 2026 Codeville Consulting Ltd. All rights reserved.
+            © 2026 Codeville. All rights reserved.
           </p>
           <div className="flex flex-wrap justify-center gap-6">
             {legalLinks.map((text) => (
